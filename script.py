@@ -19,7 +19,16 @@ print("Average Insurance Cost: " + str(average_cost) + " dollars.")
 
 # Task 5
 for i in range(len(names)):
+  
 # Task 6
   name = names[i]
   insurance_cost = actual_insurance_costs[i]
   print("The insurance cost for " + name + " is " + str(insurance_cost) + " dollars.")
+
+# Task 8
+  if insurance_cost > average_cost:
+    print("The insurance cost for " + name + " is above average.")
+  elif insurance_cost < average_cost:
+    print("The insurance cost for " + name + " is below average.")
+  else:
+    print("The insurance cost for " + name + " is equal to the average.") 
