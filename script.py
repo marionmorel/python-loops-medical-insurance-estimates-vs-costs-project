@@ -31,4 +31,10 @@ for i in range(len(names)):
   elif insurance_cost < average_cost:
     print("The insurance cost for " + name + " is below average.")
   else:
-    print("The insurance cost for " + name + " is equal to the average.") 
+    print("The insurance cost for " + name + " is equal to the average.")
+
+# Task 10
+updated_estimated_costs = [cost * 11 / 10 for cost in estimated_insurance_costs]
+
+# Task 11
+print(updated_estimated_costs)
