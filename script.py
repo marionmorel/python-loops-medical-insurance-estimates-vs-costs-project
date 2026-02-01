@@ -38,3 +38,25 @@ updated_estimated_costs = [cost * 11 / 10 for cost in estimated_insurance_costs]
 
 # Task 11
 print(updated_estimated_costs)
+
+# Task 12
+
+# Change the first for loop to a while loop
+index = 0
+total_cost = 0
+while index < len(actual_insurance_costs):
+  total_cost += actual_insurance_costs[index]
+  index += 1
+print("Average Insurance Cost: " + str(average_cost) + " dollars.")
+
+# Modify the second for loop to calculate the difference between the estimated and the average costs
+for i in range(len(names)):
+  name = names[i]
+  insurance_cost = actual_insurance_costs[i]
+  print("The insurance cost for " + name + " is " + str(insurance_cost) + " dollars.")
+  if insurance_cost > average_cost:
+    print("The insurance cost for " + name + " is above average by " + str(insurance_cost - average_cost) + " dollars.")
+  elif insurance_cost < average_cost:
+    print("The insurance cost for " + name + " is below average by " + str(average_cost - insurance_cost) + " dollars.")
+  else:
+    print("The insurance cost for " + name + " is equal to the average.")
