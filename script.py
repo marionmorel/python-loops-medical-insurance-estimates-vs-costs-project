@@ -16,3 +16,10 @@ average_cost = total_cost / len(actual_insurance_costs)
 
 # Task 4
 print("Average Insurance Cost: " + str(average_cost) + " dollars.")
+
+# Task 5
+for i in range(len(names)):
+# Task 6
+  name = names[i]
+  insurance_cost = actual_insurance_costs[i]
+  print("The insurance cost for " + name + " is " + str(insurance_cost) + " dollars.")
